@@ -4,7 +4,7 @@
 
 **Associate Machine Learning Engineer · Incoming MSc AI & Robotics Student · Full-Stack & DevOps Builder**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sadman-sakib-sarkar-9785a92b7/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sadman-sakib-sarkar/)
 [![Email](https://img.shields.io/badge/Email-contact%40sadman.uk-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@sadman.uk)
 [![Portfolio](https://img.shields.io/badge/Portfolio-sadman.uk%20(Coming%20Soon)-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://sadman.uk)
 
