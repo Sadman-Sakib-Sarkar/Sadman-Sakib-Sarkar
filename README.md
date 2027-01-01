@@ -22,6 +22,14 @@
 
 ---
 
+### Research & Publications
+
+* **[Exploring Data Augmentation for Stroke Severity Prediction: How Generative AI Enhances EEG Signal Classification](https://www.medrxiv.org/content/10.64898/2026.11.09.26367632v1)**  
+  *Presented at EFAST 2026 (Pabna University of Science and Technology, Paper ID: 656) · Preprint on medRxiv*  
+  Designed a hybrid EEG classification pipeline for 50 stroke patients comparing SMOTE, ADASYN, WGAN, and WGAN-GP data augmentation; achieved 72% accuracy with **WGAN-GP + SelectKBest + SVM**.
+
+---
+
 ### Featured Production Work (Private Repo)
 
 * **[fahimahossain.com](https://fahimahossain.com)** — Full-stack artist portfolio platform built with **Next.js** and **Django**, featuring a custom-built CMS for full content management, automated **GitHub Actions CI/CD**, and self-hosted production infrastructure on **Hetzner VPS** *(Nginx, Gunicorn, PostgreSQL, Redis, PM2)*.
